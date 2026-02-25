@@ -1,0 +1,136 @@
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    :root {
+        --font-title: "Ubuntu", sans-serif;
+        --font-desc: "Roboto", sans-serif;
+        --bg-color: #ffffff;
+        --text-color: #000000;
+        --navbar-bg-color: #265cfd;
+        /* Warna latar belakang navbar */
+        --navbar-text-color: white;
+        /* Warna teks navbar */
+    }
+
+    body {
+        margin: 0;
+        font-family: var(--font-desc);
+        color: var(--text-color);
+        background-color: var(--bg-color);
+    }
+
+    a {
+        text-decoration: none;
+        color: var(--navbar-text-color);
+    }
+
+    a:hover {
+        color: #add8e6;
+    }
+
+    ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-grow: 1;
+        justify-content: center;
+    }
+
+    li {
+        display: flex;
+    }
+
+    /* Desktop Navbar */
+    .navbar-desktop {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        background-color: var(--navbar-bg-color);
+        padding: 16px;
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        align-items: center;
+    }
+
+    .navbar-desktop .logo {
+        font-size: 24px;
+        font-weight: bold;
+        margin-right: auto;
+        color: var(--navbar-text-color);
+    }
+
+    .navbar-desktop .menu li {
+        display: inline;
+        margin-left: 16px;
+    }
+
+    .navbar-desktop .menu li a {
+        color: var(--navbar-text-color);
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+    }
+
+    /* Mobile Navbar */
+    .navbar-mobile {
+        display: none;
+        background-color: var(--navbar-bg-color);
+        padding: 12px;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+    }
+
+    .navbar-mobile .menu-mobile {
+        display: flex;
+        justify-content: space-evenly;
+        width: 100%;
+    }
+
+    .navbar-mobile .menu-mobile li {
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .navbar-mobile .menu-mobile li a {
+        color: var(--navbar-text-color);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Phosphor Icons */
+    .navbar-desktop .menu li a i,
+    .navbar-mobile .menu-mobile li a i {
+        font-size: 24px;
+        margin-right: 5px;
+    }
+
+    /* Media Queries */
+    @media (min-width: 768px) {
+        .navbar-desktop {
+            display: flex;
+        }
+
+        .navbar-mobile {
+            display: none;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .navbar-desktop {
+            display: none;
+        }
+
+        .navbar-mobile {
+            display: flex;
+        }
+    }

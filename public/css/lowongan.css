@@ -1,0 +1,159 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      margin: 0;
+      padding: 0;
+  }
+
+  .container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+  }
+
+  h1 {
+      text-align: center;
+      padding: 1rem;
+  }
+
+  .search-container {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+  }
+
+  input[type="text"] {
+      padding: 8px;
+      width: calc(50% - 10px);
+      border-radius: 5px;
+      border: 1px solid #ccc;
+  }
+
+  button {
+      padding: 8px 15px;
+      background-color: #2779bd;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+  }
+
+  button:hover {
+      background-color: #1f5a8a;
+  }
+
+  .card-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+  }
+
+  .card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      padding: 15px;
+      height: 10rem;
+      cursor: pointer;
+      transition: transform 0.2s;
+      display: flex;
+      flex-direction: column;
+      /* Menjadikan layout kartu menjadi flex horizontal */
+      align-items: start;
+      /* Menjaga item di tengah secara vertikal */
+      gap: 10px;
+      /* Spasi antara logo dan teks */
+  }
+
+  .card h2 {
+      font-size: 1rem;
+      /* Mengurangi ukuran font judul */
+      margin: 0;
+      /* Menghapus margin untuk menghindari spasi yang tidak diinginkan */
+  }
+
+  .card p {
+      font-size: 0.8rem;
+      /* Mengurangi ukuran font deskripsi */
+      margin: 0;
+      /* Menghapus margin untuk menghindari spasi yang tidak diinginkan */
+  }
+
+  .logo {
+      width: 50px;
+      /* Mengurangi ukuran logo */
+      height: auto;
+      /* Agar gambar tetap proporsional */
+  }
+
+  .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      justify-content: center;
+      align-items: center;
+  }
+
+  .modal-content {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      width: 50%;
+      max-width: 90%;
+      margin-top: 10rem;
+      text-align: left;
+      position: relative;
+  }
+
+  .close {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      cursor: pointer;
+      font-size: 20px;
+  }
+
+  /* Media query untuk perangkat mobile */
+  @media (max-width: 768px) {
+
+      .container {
+          padding: 1rem;
+      }
+
+      .card-container {
+          grid-template-columns: repeat(1, 1fr);
+          justify-items: center;
+      }
+
+      .card {
+          padding: 8px;
+          width: 80%;
+          height: auto;
+      }
+
+      .card p {
+          margin-top: 0.5rem;
+          margin-bottom: 0.5rem;
+      }
+
+      .modal-content {
+          background-color: white;
+          padding: 20px;
+          border-radius: 8px;
+          width: 80%;
+          max-width: 90%;
+          text-align: left;
+          position: relative;
+      }
+
+      .logo {
+          width: 40px;
+          /* Mengurangi ukuran logo pada perangkat mobile */
+      }
+  }
